@@ -2,9 +2,14 @@
 //
 
 #include <iostream>
-
 #include <memory>
-
 #include <vector>
 
- 
+#include "GameManager.h"
+
+
+int main()
+{
+	GameManager::Instance().Run();
+	return 0;
+}

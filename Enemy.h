@@ -6,8 +6,8 @@
 class Enemy
 
 {
-
 public:
+
 
     EnemyData Data;
 
